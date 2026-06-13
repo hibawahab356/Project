@@ -1,0 +1,39 @@
+.img{
+    width: 390px;
+    height: 319px;
+   
+    
+}
+
+#on{
+    width: 105px;
+    outline: none;
+    border: none;
+    border-radius: 17px;
+    margin-top: 20px;
+    height: 46px;
+}
+
+
+#off{
+    width: 105px;
+    height: 46px;
+    outline: none;
+    border: none;
+      border-radius: 17px;
+   margin-top: 20px;
+}
+
+.container{
+    width: 50%;
+    padding-bottom: 109px;
+    margin-top: 59px;
+    margin-left: 241px;
+    margin-right: 200px;
+   
+    display: flex;
+    flex-direction: column;
+  justify-content: center;
+    align-items: center;
+    background-color: blueviolet;
+}
